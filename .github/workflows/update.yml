@@ -9,7 +9,7 @@
 name: update
 on:
   schedule:
-    - cron: "17 2 3-12 2,5,8,11 *"   # 3rd to 12th of February, May, August and November; the ministry publishes each quarter early in the second month after it
+    - cron: "17 2 3-16 2,5,8,11 *"   # 3rd to 16th of February, May, August and November; the ministry publishes each quarter early in the second month after it
   workflow_dispatch:
 permissions:
   contents: write

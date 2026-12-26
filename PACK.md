@@ -4,7 +4,7 @@ url: https://datahub.io/core/japan-currency-interventions
 image: chart.png
 alt: Bar chart of yen bought and sold by Japan's finance ministry each year since 1991. Mostly selling until 2011, with 20 trillion yen in 2003, then buying in 2022, 2024 and 2026, when it reached 27 trillion yen by September. Source, Ministry of Finance, Japan.
 utm_campaign: japan_currency_interventions
-factcheck: PENDING
+factcheck: PASS 2026-12-26 (independent agent; fixes applied)
 ---
 
 # Promotion pack: japan-currency-interventions
